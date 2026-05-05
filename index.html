@@ -1,6 +1,22 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+     <!-- 👇 把跳转代码放在这里，越靠前越好！ -->
+<!-- 👇 核心跳转代码：放在最前面，减少闪烁 -->
+    <script type="text/javascript">
+      (function() {
+        var ua = navigator.userAgent.toLowerCase();
+        // 检测是否为移动设备
+        var isMobile = /iphone|ipad|ipod|android|mobile|windows phone/g.test(ua);
+        
+        // 如果是移动设备，立刻跳转到你的移动端网址
+        if (isMobile) {
+          window.location.href = 'https://moonlight-bird.github.io/zaoba.github.io/';
+        }
+      })();
+    </script>
+
+    <!-- 下面才是你原本的其他 meta 标签和 CSS 引入 -->
     <meta charset="UTF-8">
     <title>逃离早八：狂暴版</title>
     <!-- 背景音乐 -->
