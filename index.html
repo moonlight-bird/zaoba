@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-     <!-- 👇 把跳转代码放在这里，越靠前越好！ -->
-<!-- 👇 核心跳转代码：放在最前面，减少闪烁 -->
+    <!-- 👇 把跳转代码放在这里，越靠前越好！ -->
+    <!-- 👇 核心跳转代码：放在最前面，减少闪烁 -->
     <script type="text/javascript">
-      (function() {
-        var ua = navigator.userAgent.toLowerCase();
-        // 检测是否为移动设备
-        var isMobile = /iphone|ipad|ipod|android|mobile|windows phone/g.test(ua);
-        
-        // 如果是移动设备，立刻跳转到你的移动端网址
-        if (isMobile) {
-          window.location.href = 'https://moonlight-bird.github.io/zaoba.github.io/';
-        }
-      })();
+        (function() {
+            var ua = navigator.userAgent.toLowerCase();
+            // 检测是否为移动设备
+            var isMobile = /iphone|ipad|ipod|android|mobile|windows phone/g.test(ua);
+
+            // 如果是移动设备，立刻跳转到你的移动端网址
+            if (isMobile) {
+                window.location.href = 'https://moonlight-bird.github.io/zaoba.github.io/';
+            }
+        })();
     </script>
 
     <!-- 下面才是你原本的其他 meta 标签和 CSS 引入 -->
@@ -63,7 +63,7 @@
             z-index: 10;
             box-sizing: border-box;
             border: 2px solid #e6b800;
-            transition: transform 0.1s;
+            will-change: top, transform;
             object-fit: cover;
         }
 
@@ -486,8 +486,8 @@
             总学分=游戏时长+增益加分
             <b>经过蓝色柱子会加上柱子上的分数</b>：签到 (+30~60s)<br>
             <b>绿/紫道具为“老师请假”“同学帮忙”等增益道具，吃到会开启狂暴模式</b>：<span style="color:rgba(255,0,0,0.82)">狂暴模式下 (6秒无敌)</span><br>
-            可以撞碎学生会/督导并且获得额外加分 (+200s)
-            注意不要触顶或触底
+            可以撞碎学生会/督导并且获得额外加分 (+200s)<br>
+            <b></b>：<span style="color:rgba(141,255,208,0.99)">注意不要触顶或触底</span><br>
         </p>
         <button onclick="startGame()">开始早八</button>
     </div>
